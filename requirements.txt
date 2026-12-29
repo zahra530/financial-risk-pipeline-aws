@@ -1,0 +1,2 @@
+pandas>=2.0
+# boto3 is only needed for the AWS path: pip install boto3
